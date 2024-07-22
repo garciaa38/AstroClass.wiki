@@ -11,5 +11,5 @@ Checkout the structure of AstroClass's robust database.
 ### [📚 User Stories](https://github.com/garciaa38/AstroClass/wiki/User-Stories)
 See how teachers, students, and parents can connect through our user stories.
 
-### [🔗 API Routes]
+### [🔗 API Routes](https://github.com/garciaa38/AstroClass/wiki/API%E2%80%90Documentation)
 Check out the API routes being used to keep our data structure together.
