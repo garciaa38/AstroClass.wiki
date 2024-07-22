@@ -12,6 +12,20 @@ Teachers can update their classes, including manually inputting new students int
 ## DELETE
 Teachers can delete students off of their classes or delete a class entirely.
 
+# Rewards/Feedback
+
+## GET
+Teachers can a list of available rewards or feedback they have made that they can use to award students with points. These rewards/feedback are tracked per student, meaning in a future update, parents will be able to see which rewards and what kind of constructive feedback their child has received throughout the school year in each of their child's classes.
+
+## POST
+Teachers can create as many Rewards/Feedback as they would like for their class. Teachers are encouraged to give the name of the reward and feedback descriptive names so it's clear how each student is doing in their class.
+
+## PUT
+Teachers are able to edit their rewards/feedback including the name as well as point value.
+
+## DELETE
+For full control, teachers are able to delete their any reward/feedback on their list if they find it to be too bloated.
+
 # Message Board
 
 ## GET
