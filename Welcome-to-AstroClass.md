@@ -5,7 +5,7 @@ AstroClass is meant to be the all in one teacher app to help your class reach ne
 ### [🚀 Features List](https://github.com/garciaa38/AstroClass/wiki/Feature-List)
 Discover the comprehensive list of features that is offered through AstroClass.
 
-### [💡 Database Schema]
+### [💡 Database Schema](https://github.com/garciaa38/AstroClass/wiki/Database-Schema)
 Checkout the structure of AstroClass's robust database.
 
 ### [📚 User Stories]
